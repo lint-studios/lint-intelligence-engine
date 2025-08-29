@@ -1,0 +1,7 @@
+anthropic
+scikit-learn
+pandas
+numpy
+requests
+python-dotenv
+hdbscan
